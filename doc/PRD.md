@@ -284,7 +284,7 @@ Workflow completo na era da IA
 
 ### 6.1 Estrutura de Arquivos
 ```
-webp/
+arckhe-webp/
 ├── index.html                    # Landing page principal
 ├── curso/
 │   ├── trilha1/                  # Fundamentos (Emerald)
