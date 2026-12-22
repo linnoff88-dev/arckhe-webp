@@ -1,26 +1,26 @@
-[![arckhe-webp — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-webp/)
-
 # arckhe-webp — ARCKHÉ AI
 
-Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
+[![arckhe-webp](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-webp/)
 
-**URL:** https://linnoff88-dev.github.io/arckhe-webp/
+**Conteúdo completo:** [https://linnoff88-dev.github.io/arckhe-webp/](https://linnoff88-dev.github.io/arckhe-webp/)
 
-## Estrutura
+## O que há neste repositório
 
-| Pasta | Conteúdo |
-|---|---|
-| `.bmad-core/` | Conteúdo publicado |
-| `.claude/` | Conteúdo publicado |
-| `curso/` | Conteúdo publicado |
-| `doc/` | Conteúdo publicado |
-| `ref/` | Conteúdo publicado |
+- `curso`
+- `doc`
+- `index.html`
+- `package-lock.json`
+- `package.json`
+- `ref`
 
-## Navegação
+## Na mesma família (N2)
 
-- [Página publicada](https://linnoff88-dev.github.io/arckhe-webp/)
-- [Repositório](https://github.com/linnoff88-dev/arckhe-webp)
+Outros projetos do núcleo **N2** — Produção de vídeo — fábricas, motores e pipelines:
+
+- [magi2](https://linnoff88-dev.github.io/arckhe-magi2/guia/)
+- [microdramas-auto](https://linnoff88-dev.github.io/arckhe-microdramas-auto/guia/)
+- [formacao-cinema-ia-fabrica-v72](https://linnoff88-dev.github.io/arckhe-formacao-cinema-ia-fabrica-v72/guia/)
 
 ---
 
-ARCKHÉ AI · [linnoff88-dev/arckhe-webp](https://github.com/linnoff88-dev/arckhe-webp)
+ARCKHÉ AI · [arckhe-webp](https://github.com/linnoff88-dev/arckhe-webp)
